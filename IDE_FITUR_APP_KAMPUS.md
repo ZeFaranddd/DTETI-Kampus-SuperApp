@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Integrasi App Calendar dengan Jadwal Perkuliahan
+* **Deskripsi Singkat:** Fitur ini mengintegrasikan jadwal perkuliahan pada simaster dengan layanan aplikasi calendar eksternal (misalnya Google Calendar). Pengumuman mengenai perpindahan dan pembatalan perkuliahan dari dosen juga terintegrasi. Pengumuman dari dosen yang masuk ke dalam Simaster diolah dengan AI/ML yang kemudian diintegrasikan jadwal perubahannya ke aplikasi Calendar eksternal.
+* **Target Pengguna Utama:** Mahasiswa DTETI 
+* **Value Proposition:** Membuat komunikasi saat ada perpindahan/pembatalan kelas menjadi lebih efektif, dan tidak ada jadwal mahasiswa terbuang.
+* **Diajukan oleh:** 540618
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
